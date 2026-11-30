@@ -1,0 +1,10 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+  X-Frame-Options: DENY
+
+/manifest.json
+  Cache-Control: no-cache
+
+/cards/*
+  Cache-Control: no-cache
