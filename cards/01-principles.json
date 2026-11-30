@@ -1,0 +1,50 @@
+{
+  "topic": "Core Principles",
+  "description": "The motto, the castle analogy and the seven NIST SP 800-207 principles",
+  "cards": [
+    {
+      "front": "What is the core motto of Zero Trust?",
+      "back": "Never trust, always verify.\nNo person or device is trusted by default, even inside the network. Every person and device is checked every time they try to access something."
+    },
+    {
+      "front": "The cheat sheet compares traditional security to a castle with walls. What weakness does that highlight, and how does Zero Trust differ?",
+      "back": "Once you're inside the walls you can reach everything, so an attacker who gets in can move around and steal data.\nZero Trust puts a guard at every door: every person and device is checked at every access attempt."
+    },
+    {
+      "front": "Which standard do the seven core Zero Trust principles come from?",
+      "back": "NIST SP 800-207 (Zero Trust Architecture)."
+    },
+    {
+      "front": "List the seven core Zero Trust principles (short names).",
+      "back": "1. All data sources and computing services are resources\n2. All communication is secured regardless of network location\n3. Access is granted per session\n4. Access is determined by dynamic policy\n5. Monitor and measure the security posture of all assets\n6. Authentication and authorization are dynamic and strictly enforced\n7. Collect information to improve security posture"
+    },
+    {
+      "front": "Principle 1: What counts as a 'resource' that needs its own protection?",
+      "back": "Everything: servers, databases, cloud services, IoT devices and user devices.\nNothing is assumed safe just because it is 'internal', and each resource needs its own security controls."
+    },
+    {
+      "front": "Principle 2: What must be true of all communication, and what encryption level is recommended?",
+      "back": "All communication is encrypted and authenticated regardless of network location (office-to-cloud, internal system-to-system, home-to-work). Location doesn't determine trust.\nRecommended: TLS 1.3 or better."
+    },
+    {
+      "front": "Principle 3: What does per-session access mean, and what does it NOT require?",
+      "back": "Each resource session is authorized with least privilege, and access to one resource must not automatically grant access to another.\nIt does NOT require a new interactive login for every request: NIST permits a sufficiently recent trust evaluation. Set session expiry and reauthentication by resource sensitivity and risk."
+    },
+    {
+      "front": "Principle 4: Which factors feed a dynamic access policy?",
+      "back": "Who is asking, what device, where from, what time, and how they normally behave. Policies change with risk.\nExample: payroll during work hours on a work laptop is low risk; bulk downloads at 2 AM from a coffee shop is high risk."
+    },
+    {
+      "front": "Principle 5: What happens to assets that fall out of compliance?",
+      "back": "They lose access.\nContinuously monitor the health of all devices and systems (patches, antivirus, configuration changes, suspicious behavior). 'If you can't see it, you can't protect it.'"
+    },
+    {
+      "front": "Principle 6: What can trigger reauthentication or reauthorization?",
+      "back": "A time limit, a request for another resource, or suspicious activity.\nAuthn/authz are enforced before access and ongoing sessions are reevaluated per policy. Revoke access when policy no longer permits it, balancing security with availability and usability."
+    },
+    {
+      "front": "Principle 7: What should be collected, and what must you consider while collecting it?",
+      "back": "Collect asset posture, traffic and access-request data to improve security decisions.\nAssess and mitigate the privacy risks of this monitoring (NIST SP 800-207 s6.2), and follow the Logging Cheat Sheet guidance on excluding sensitive data and protecting logs."
+    }
+  ]
+}

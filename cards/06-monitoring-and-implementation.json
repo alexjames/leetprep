@@ -1,0 +1,38 @@
+{
+  "topic": "Monitoring & Implementation Phases",
+  "description": "Security operations, metrics, migration approach, the four phases and the CISA maturity model",
+  "cards": [
+    {
+      "front": "What four capabilities make up Security Operations monitoring?",
+      "back": "1. SIEM integration: collect and analyze logs from all systems\n2. Threat hunting: actively look for signs of attack\n3. Automated response: automatically block suspicious activity\n4. Behavior analysis: learn normal patterns and detect anomalies"
+    },
+    {
+      "front": "Which four key metrics should you track?",
+      "back": "- Authentication success vs failure rates\n- Number of security policy violations\n- MTTD: mean time to detect threats\n- MTTR: mean time to respond to incidents"
+    },
+    {
+      "front": "What does NIST SP 800-207 s7 recommend about migration, and are the phases a fixed schedule?",
+      "back": "Incremental migration, where existing and Zero Trust workflows can coexist. Plan around your resources, risks and dependencies.\nThe four phases are illustrative activities, NOT a fixed schedule."
+    },
+    {
+      "front": "Phase 1 (Get the Basics Right): what are the four activities?",
+      "back": "1. Figure out what you have: inventory users, devices, apps and data flows (expect shadow IT)\n2. Strong, phishing-resistant MFA everywhere (plan user training)\n3. Narrow remote access: move suitable workflows to app-specific access (ZTNA); restrict and monitor legacy VPN during transition\n4. Control admin access: PAM, remove permanent admin rights, use temporary access"
+    },
+    {
+      "front": "Phase 2 (Add Zero Trust Controls): what are the three activities?",
+      "back": "1. Break up the network: micro-segment, starting with the most important applications\n2. Monitor devices constantly: insecure devices lose or get limited access\n3. Secure applications: identity-aware access at entry points plus resource-level authorization within the app (WAF complements but doesn't establish access rights)"
+    },
+    {
+      "front": "Phase 3 (Advanced Capabilities): what are the three activities?",
+      "back": "1. Add behavior monitoring (learn normal behavior; needs ML and lots of data)\n2. Automate responses (isolate compromised accounts, quarantine devices, update policies, faster than humans)\n3. Use your data to refine policies (fine-tuning, not building new things)"
+    },
+    {
+      "front": "Phase 4 (ongoing): what are its three themes?",
+      "back": "1. Stay current: update threat intel, risk scoring and policies\n2. Plan ahead: post-quantum cryptography, new authentication methods, AI-powered security tools\n3. Measure what matters: detection and response speed, policy violations, user satisfaction\nZero Trust is never done."
+    },
+    {
+      "front": "Which maturity model does the sheet suggest, and what are its pillars and stages?",
+      "back": "CISA Zero Trust Maturity Model v2.0.\nPillars: identity, devices, networks, applications and workloads, data.\nStages: Traditional, Initial, Advanced, Optimal. They describe capabilities, not calendar deadlines, and pillars may progress at different rates."
+    }
+  ]
+}

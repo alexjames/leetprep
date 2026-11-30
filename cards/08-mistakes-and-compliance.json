@@ -1,0 +1,42 @@
+{
+  "topic": "Mistakes, Compliance & Tech Categories",
+  "description": "Common technical and organizational mistakes, compliance mapping and technology categories",
+  "cards": [
+    {
+      "front": "Name the four technical mistakes to avoid.",
+      "back": "1. Relying only on network security (Zero Trust is fundamentally identity-based; 'inside vs outside' thinking misses the point)\n2. Not monitoring enough (invest in SIEM and analytics that can handle the data volume)\n3. Making security too hard for users (they'll find workarounds; use risk-based authentication and test with real users)\n4. Forgetting legacy systems (often hold sensitive data and become the weakest link)"
+    },
+    {
+      "front": "Name the four organizational mistakes to avoid.",
+      "back": "1. No executive support (get sponsorship before starting)\n2. Skipping user training (more than email announcements)\n3. Skipping migration validation (pilot, confirm legitimate access still works, monitor policy decisions before expanding; NIST SP 800-207 s7.3)\n4. Vendor lock-in (prefer open standards and multi-vendor integration)"
+    },
+    {
+      "front": "Compliance mapping: which standard maps to 'strong access controls, continuous monitoring, audit logging'?",
+      "back": "SOC 2."
+    },
+    {
+      "front": "Compliance mapping: which standard maps to 'risk-based access decisions, information security management'?",
+      "back": "ISO 27001."
+    },
+    {
+      "front": "Compliance mapping: which standard maps to 'network segmentation, encrypted communications, access monitoring'?",
+      "back": "PCI DSS."
+    },
+    {
+      "front": "Compliance mapping: which standard maps to 'granular access controls, data encryption, audit trails'?",
+      "back": "HIPAA."
+    },
+    {
+      "front": "Compliance mapping: which standard maps to 'privacy-by-design, data access logging, breach detection'?",
+      "back": "GDPR."
+    },
+    {
+      "front": "Compliance mapping: which requirement maps to 'phishing-resistant MFA, device certificates, encrypted DNS'?",
+      "back": "OMB M-22-09."
+    },
+    {
+      "front": "What are the four technology categories Zero Trust needs working together?",
+      "back": "1. Identity and Access Management: strong authentication (MFA) and risk-based access decisions\n2. Zero Trust Network Access (ZTNA): resource-specific access, with restricted legacy paths during migration\n3. Web Application Security: protect apps and APIs from OWASP Top 10 attacks\n4. Security Monitoring: real-time visibility and automated response"
+    }
+  ]
+}

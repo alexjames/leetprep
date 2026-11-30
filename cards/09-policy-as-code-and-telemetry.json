@@ -1,0 +1,42 @@
+{
+  "topic": "Policy-as-Code & Telemetry",
+  "description": "Cloud-native implementation options: policy-as-code, continuous verification, telemetry signals and the security loop",
+  "cards": [
+    {
+      "front": "Are policy-as-code, continuous verification and telemetry universal Zero Trust requirements?",
+      "back": "No. They are implementation options for cloud-native workloads. NIST SP 800-207 s2.1 defines technology-agnostic principles, and a particular tool or pipeline is not proof of Zero Trust."
+    },
+    {
+      "front": "What are the four key principles of policy-as-code?",
+      "back": "1. Version-controlled policies\n2. Tested within CI/CD pipelines\n3. Automatically enforced at deployment\n4. Traceable via audit logs"
+    },
+    {
+      "front": "Name the recommended policy-as-code tools.",
+      "back": "- Open Policy Agent (OPA) / Gatekeeper\n- Kyverno\n- Cilium Network Policies\n- Cloud provider policy engines: AWS SCP, Azure Policy, GCP Org Policy"
+    },
+    {
+      "front": "Name the policy-as-code use cases.",
+      "back": "- Admission control\n- Workload security (privileges, capabilities, runtime profiles)\n- Network segmentation (L3-L7)\n- Image and artifact security\n- RBAC enforcement"
+    },
+    {
+      "front": "Give examples of continuous verification.",
+      "back": "- Workload identity verification (SPIFFE/SPIRE, IAM)\n- Image signature validation (cosign / sigstore)\n- Security quality gates (SAST, IaC scanning, image scanning)\n- RBAC drift detection\n- Network policy drift detection\n- Automated enforcement at admission"
+    },
+    {
+      "front": "What can admission checks do, and what can't they replace?",
+      "back": "They can reject deployments that violate configured policies.\nThey do NOT replace runtime resource authorization; they complement resource-access authentication and authorization."
+    },
+    {
+      "front": "Name the five suggested telemetry signal types.",
+      "back": "1. Identity: user + service + workload identity correlation\n2. Network: anomalous east-west traffic, failed logins\n3. Runtime: syscall anomalies, unauthorized execs, filesystem changes\n4. Deployment: manifest change anomalies, signature mismatches\n5. Vulnerability: CVSS, exploitability, runtime reachability"
+    },
+    {
+      "front": "Name the recommended telemetry tools.",
+      "back": "- Cilium Hubble\n- Falco or Tetragon (eBPF-based runtime signals)\n- OpenTelemetry (OTel)\n- Istio / Linkerd telemetry"
+    },
+    {
+      "front": "What are the four steps of the Zero Trust Security Loop, in order?",
+      "back": "1. Policy-as-Code: policies defined in code repos and tested\n2. Continuous Verification: every change and deployment validated against policies\n3. Telemetry Signals: runtime signals give continuous monitoring\n4. Feedback Loop: collected signals refine the policies"
+    }
+  ]
+}

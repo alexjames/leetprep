@@ -1,0 +1,34 @@
+{
+  "topic": "Legacy Systems & Cloud",
+  "description": "Why legacy systems are hard, how to protect them, plus multi-cloud and container guidance",
+  "cards": [
+    {
+      "front": "Name the four common legacy system problems.",
+      "back": "1. Weak authentication: often only username/password, no MFA option\n2. Network dependencies: built for flat trusted networks; break under micro-segmentation\n3. No encryption: data sent in plain text\n4. Limited logging: blind spots for monitoring and compliance\nAttackers often focus on legacy systems because they are harder to secure."
+    },
+    {
+      "front": "Name the four solutions for protecting legacy systems without replacing them.",
+      "back": "1. Security proxies and wrappers (identity-aware proxies, app firewalls, API gateways)\n2. Network isolation into separate, heavily monitored zones with restricted access\n3. Protocol translation\n4. Enhanced monitoring with network-based detection"
+    },
+    {
+      "front": "How do security proxies and wrappers protect legacy systems?",
+      "back": "The proxy handles strong authentication, MFA, session management and other Zero Trust verification, then passes authenticated requests to the legacy system in whatever way it understands. Works especially well for web-based legacy applications."
+    },
+    {
+      "front": "What does protocol translation do for legacy systems? Give the example.",
+      "back": "Translation gateways convert modern authentication tokens (SAML, OAuth) into whatever format the legacy system expects (Kerberos, basic auth), bridging old and new security approaches when the system can't be modified."
+    },
+    {
+      "front": "Why use enhanced monitoring for legacy systems, and what is its limit?",
+      "back": "Use network-based detection tools to watch traffic patterns, connection attempts and data flows when the system can't log properly itself.\nYou won't get the visibility of a modern application, but it's better than no monitoring."
+    },
+    {
+      "front": "What are the four multi-cloud considerations?",
+      "back": "1. Connect identities: same login across all clouds\n2. Secure connections: encrypt communication between cloud environments\n3. Consistent policies everywhere\n4. Centralized monitoring: security events from all clouds in one place"
+    },
+    {
+      "front": "What are the four container security controls?",
+      "back": "1. Service mesh: automatically handles identity and encryption between containers\n2. Network policies: control which containers can talk to each other\n3. Scan images for vulnerabilities\n4. Runtime protection: monitor container behavior for threats"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "topic": "Identity & Access Management",
+  "description": "MFA tiers, account management and access control rules",
+  "cards": [
+    {
+      "front": "Who needs MFA under Zero Trust?",
+      "back": "Everyone: employees, contractors and partners."
+    },
+    {
+      "front": "Which MFA methods are in the most secure (highly phishing-resistant) tier?",
+      "back": "- FIDO2 hardware security keys (used with a PIN, biometric activation or a separate password)\n- WebAuthn platform authenticators: passkeys with required user verification (device PIN or biometrics)\n- Smart cards / PIV cards (PKI-based)"
+    },
+    {
+      "front": "Does a biometric match on its own count as MFA?",
+      "back": "No. Biometrics can activate a physical cryptographic authenticator, which combines possession of that authenticator with a biometric match.\nSee NIST SP 800-63B-4 s3.2.3 and the Passkey Security Cheat Sheet."
+    },
+    {
+      "front": "Which MFA options are 'good' but not top tier, and which should you avoid?",
+      "back": "Good: TOTP-based authenticator apps; backup codes (for when primary methods fail).\nAvoid: SMS-based MFA, which is vulnerable to SIM swapping and phishing."
+    },
+    {
+      "front": "How should MFA strength adapt to risk, and what does OMB M-22-09 mandate?",
+      "back": "Use conditional access so high-risk situations require stronger authentication.\nOMB M-22-09 mandates phishing-resistant MFA for U.S. federal agencies."
+    },
+    {
+      "front": "List the four user-account management practices.",
+      "back": "1. Use one identity system (no multiple user databases)\n2. Automate account creation with role-based access\n3. Review access regularly (every quarter)\n4. Use separate admin accounts (don't administer with regular accounts)"
+    },
+    {
+      "front": "List the four access control rules from the IAM section.",
+      "back": "1. Least privilege: the minimum access needed for the job\n2. Just-in-time access: elevated access only when needed for a specific task\n3. No permanent admin rights: remove always-on admin privileges\n4. Smart decisions: consider user role, location and device"
+    }
+  ]
+}

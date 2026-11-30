@@ -1,0 +1,46 @@
+{
+  "topic": "Threats: Traditional vs Zero Trust",
+  "description": "How Zero Trust responds to common attack scenarios and modern attack patterns",
+  "cards": [
+    {
+      "front": "Stolen credentials: traditional response vs Zero Trust response?",
+      "back": "Traditional: reset the password, add basic MFA.\nZero Trust: continuous risk assessment, device verification and behavioral analysis. Access can be denied even with valid credentials if risk is high."
+    },
+    {
+      "front": "Insider threat: traditional response vs Zero Trust response?",
+      "back": "Traditional: trust employees inside the network perimeter.\nZero Trust: verify every action regardless of location, role or tenure. No implicit trust."
+    },
+    {
+      "front": "Lateral movement: traditional response vs Zero Trust response?",
+      "back": "Traditional: perimeter security with a flat internal network.\nZero Trust: micro-segmentation blocks movement between systems, and each connection is verified."
+    },
+    {
+      "front": "Compromised device: traditional response vs Zero Trust response?",
+      "back": "Traditional: VPN access grants network access.\nZero Trust: device health is continuously monitored, and access is revoked immediately if compromise is detected."
+    },
+    {
+      "front": "Privileged account abuse: traditional response vs Zero Trust response?",
+      "back": "Traditional: permanent admin rights with periodic reviews.\nZero Trust: just-in-time access with automatic expiration and continuous monitoring."
+    },
+    {
+      "front": "Data exfiltration: traditional response vs Zero Trust response?",
+      "back": "Traditional: network monitoring and DLP at the perimeter.\nZero Trust: data-level access controls with real-time behavior analysis."
+    },
+    {
+      "front": "Supply chain attacks (e.g. SolarWinds): why do they bypass perimeter security, and how does Zero Trust respond?",
+      "back": "Malicious code is hidden inside trusted software, so it bypasses the perimeter completely.\nResponse: application-level identity verification, runtime behavior monitoring and micro-segmentation to limit the damage."
+    },
+    {
+      "front": "Cloud configuration drift: what is the risk and the Zero Trust response?",
+      "back": "Risk: misconfigured cloud resources expose data outside traditional network boundaries.\nResponse: policy-as-code, continuous compliance monitoring and resource-level access controls."
+    },
+    {
+      "front": "API-first attacks: why do they sidestep network security, and what does Zero Trust require?",
+      "back": "They hit APIs directly, bypassing network controls.\nZero Trust requires authentication and authorization for every API call, request schema validation, and behavioral analysis to catch abuse patterns."
+    },
+    {
+      "front": "Identity-based attacks (Pass-the-Hash, Golden Ticket): what do they do and how does Zero Trust respond?",
+      "back": "They steal identity tokens to impersonate legitimate users.\nResponse: short-lived tokens with continuous validation, device binding, and behavioral analysis to detect unusual access patterns."
+    }
+  ]
+}

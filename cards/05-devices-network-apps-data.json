@@ -1,0 +1,38 @@
+{
+  "topic": "Devices, Network, Apps & Data",
+  "description": "Device trust, endpoint protection, micro-segmentation, application and data controls",
+  "cards": [
+    {
+      "front": "What must be in place before you trust a device? (Trusting Devices)",
+      "back": "1. Register all devices (approved list with unique certificates)\n2. Continuous health assessment (antivirus, OS patches, configuration)\n3. Certificate-based device identity (PKI)\n4. Vulnerability scanning of posture and patch levels\n5. Automatically revoke trust if the device is compromised"
+    },
+    {
+      "front": "What are the four endpoint protections every device needs?",
+      "back": "1. Anti-malware software (real-time)\n2. Behavior monitoring\n3. Full disk encryption\n4. Remote wipe (for lost or stolen devices)"
+    },
+    {
+      "front": "List the four micro-segmentation practices.",
+      "back": "1. Separate by application: each app gets its own network segment\n2. Block by default: no traffic unless specifically permitted\n3. Monitor internal traffic\n4. Encrypt all communication between systems"
+    },
+    {
+      "front": "What are the four network controls, and what is the stance on VPN / remote access?",
+      "back": "DNS filtering, web filtering, limit remote access, monitor traffic.\nPrefer access to specific resources over broad network access. Restrict and monitor any VPN still needed during migration; a VPN connection alone must not authorize access to other resources."
+    },
+    {
+      "front": "What does an identity-aware proxy do?",
+      "back": "Checks user identity before allowing access to an application."
+    },
+    {
+      "front": "What role does a WAF play, and what can it NOT replace?",
+      "back": "A WAF filters requests for common attack patterns (e.g. OWASP CRS) as defense in depth.\nIt does NOT replace application authorization or business-rule enforcement. Enforce access control in trusted server-side code; a WAF doesn't establish a user's right to an object or action."
+    },
+    {
+      "front": "What should API security gateways do for microservice communication?",
+      "back": "Authenticate every API call, validate request schemas and enforce rate limits (following REST security best practices)."
+    },
+    {
+      "front": "List the four data protection methods.",
+      "back": "1. Classify data by sensitivity\n2. Encrypt data at rest and in transit (proper cryptographic storage)\n3. Prevent data loss: monitor and block unauthorized transfers\n4. Log all access: who accessed what and when"
+    }
+  ]
+}

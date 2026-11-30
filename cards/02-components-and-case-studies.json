@@ -1,0 +1,38 @@
+{
+  "topic": "Components & Case Studies",
+  "description": "Policy Engine, Policy Administrator, Policy Enforcement Point and three worked examples",
+  "cards": [
+    {
+      "front": "Name the three core ZTA components.",
+      "back": "1. Policy Engine\n2. Policy Administrator\n3. Policy Enforcement Point\nTogether they decide, establish, monitor and terminate resource access according to policy. This does not require a new interactive login at every enforcement point."
+    },
+    {
+      "front": "What does the Policy Engine do, and what is the tricky part?",
+      "back": "It decides whether to allow or block access, using user identity, device health, location, behavior and risk scores.\nThe tricky part: writing policies that are secure but don't make work impossible."
+    },
+    {
+      "front": "What is the job of the Policy Administrator?",
+      "back": "It takes the Policy Engine's decision and tells the enforcement systems what to do.\nExample: the engine says 'allow but require extra verification'; the administrator works out the details and sends commands to the right systems."
+    },
+    {
+      "front": "What are Policy Enforcement Points, and where should they sit?",
+      "back": "They actually allow or block access attempts: firewalls, proxy servers, application gateways and API gateways.\nEnforcement must happen everywhere, not just at the network edge."
+    },
+    {
+      "front": "Case 1: A finance manager opens payroll from home at 11:30 PM on a company laptop. How did Zero Trust handle it?",
+      "back": "Risk factors: odd hour, home network, sensitive data. Good signs: current company laptop, valid device certificate, right job role.\nResponse: extra verification (hardware security key plus phone approval), then a 90-minute session with detailed logging and extra verification for large downloads.\nControls matched the risk; she finished her work without calling IT."
+    },
+    {
+      "front": "Case 2: A contractor connects from a brand-new, never-seen laptop. How did Zero Trust handle it?",
+      "back": "Direct network access was blocked, but he was sent to a secure browser / isolated cloud environment with only the dev tools he needed.\nSession recorded, no file downloads, nothing outside his project, nothing touching his laptop.\nHe stayed productive and the company kept full control of code and data."
+    },
+    {
+      "front": "Case 3: A marketing manager suddenly opens engineering documents (legitimate cross-team project). How did Zero Trust handle it?",
+      "back": "Unusual pattern raised a medium-risk alert. Instead of blocking, an automated workflow required manager approval (notifying her boss and the engineering lead).\nOnce approved: temporary access that expires in 24 hours, detailed logging, a summary to the security team, and extensions require a business reason."
+    },
+    {
+      "front": "What do the three case studies show about good Zero Trust?",
+      "back": "It doesn't just say yes or no. It weighs multiple risk factors, applies controls proportional to the risk, balances security with business needs, and keeps detailed records for compliance and investigation.\nThis adaptivity separates good Zero Trust from basic access control."
+    }
+  ]
+}
